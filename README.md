@@ -1,5 +1,12 @@
 # desktop-homunculus
 
+> [!IMPORTANT]
+> I was working on [homunculus-prototype](https://github.com/not-elm/homunculus-prototype) to take this project further and create a partner that's more autonomous and feels closer to its user.
+>
+> That repository moves from Bevy to Unity. The aim was to make it possible to extend the character with more flexible actions.
+>
+> But I ran out of motivation and the work has stopped, so I'm leaving it to anyone who wants to pick it up. If it ends up being useful to someone, I'll be glad.
+
 > [!NOTE]
 > This project is in **early alpha**. APIs, features, and MOD interfaces may change without notice.
 
